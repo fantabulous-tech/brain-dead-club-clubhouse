@@ -1,0 +1,5 @@
+# Copy to .dev.vars for local runs. Each code is the secret part of a link: /c/<code>. 6 to 60 letters, digits, - or _
+ROOM_CODES=test-room-1,test-room-2
+# Optional Cloudflare call relay, for guests whose networks block direct connections
+# TURN_KEY_ID=your-turn-key-id
+# TURN_KEY_TOKEN=your-turn-key-token
